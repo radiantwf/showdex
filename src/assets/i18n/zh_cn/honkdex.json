@@ -1,0 +1,54 @@
+{
+  "--meta": {
+    "name": "honkdex",
+    "version": "1.0.2",
+    "locale": "zh-cn",
+    "created": "2024-04-18T12:29:07.229+0800",
+    "updated": "2026-12-05"
+  },
+  "contextMenu": {
+    "save": "$t(common:labels.save)",
+    "saving": "$t(common:labels.saving)...",
+    "saved": "$t(common:labels.saved)",
+    "dupeHonkdex": "$t(common:labels.duplicate)",
+    "openHellodex": "$t(common:products.hellodex_one)",
+    "close": "$t(common:labels.close)",
+    "dumpBugReport": "导出错误报告"
+  },
+  "battle": {
+    "gen": {
+      "aria": "世代选择器",
+      "optionAria": "切换至第 {{gen}} 世代",
+      "locked": "在计算器中切换世代将会打开一个<strong>新的</strong>、<strong>空白的</strong> $t(common:products.honkdex_one)",
+      "friendlyLabel": "第 {{gen}} 世代"
+    },
+    "name": {
+      "hint": "为此 $t(common:products.honk_one) 命名以保存",
+      "dupe": "{{name}} 的副本",
+      "friends": "好友"
+    },
+    "format": {
+      "aria": "对战规则选择器",
+      "hint": "???",
+      "empty": "无可用规则"
+    },
+    "save": {
+      "unsaved": "$t(common:labels.save)",
+      "saving": "$t(common:labels.saving)...",
+      "savedRecently": "刚刚$t(common:labels.saved)",
+      "savedAgo": "{{ago}}前$t(common:labels.saved)"
+    },
+    "dupe": {
+      "label": "$t(common:labels.duplicate)",
+      "tooltip": "复制 Honk"
+    },
+    "close": {
+      "label": "$t(common:labels.close)",
+      "tooltip": "立即关闭 $t(common:products.honkdex_one)<br />(不会保存！)"
+    }
+  },
+  "sideControls": {
+    "activeLabel": "$t(common:labels.active)",
+    "dupeLabel": "复制"
+  }
+}

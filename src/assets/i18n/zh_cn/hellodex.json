@@ -1,0 +1,136 @@
+{
+  "--meta": {
+    "name": "hellodex",
+    "version": "1.0.3",
+    "locale": "zh-cn",
+    "created": "2024-04-18T12:29:07.229+0800",
+    "updated": "2026-12-05"
+  },
+  "contextMenu": {
+    "newHonk": "新建 $t(common:products.honk_one)",
+    "newNote": "新建 $t(common:products.note_one)",
+    "spectate": "观战",
+    "settings": "$t(common:labels.setting_other)",
+    "close": "$t(common:labels.close)"
+  },
+  "header": {
+    "title": "<keith /> <and>&amp;</and> <cameron />",
+    "subtitle": "为您呈现"
+  },
+  "instances": {
+    "empty": {
+      "openAlways": "在<strong>对战</strong>或<spectate>观战</spectate>时，计算器将自动打开",
+      "openPlaying": "在<strong>对战</strong>时，计算器将自动打开",
+      "openSpectating": "在<spectate>观战</spectate>时，计算器将自动打开",
+      "openNever": "根据当前<settings>设置</settings>，计算器不会自动打开",
+      "settingsTooltip": "打开 $t(common:products.showdex) 设置",
+      "spectateTooltip": "查看进行中的对战"
+    },
+    "calcdex": {
+      "contextMenu": {
+        "open": "$t(common:labels.open)",
+        "convertHonk": "转换为 $t(common:products.honk_one)",
+        "closeBattle": "退出对战"
+      }
+    },
+    "honkdex": {
+      "contextMenu": {
+        "open": "$t(common:labels.open)",
+        "dupe": "$t(common:labels.duplicate)",
+        "remove": "$t(common:labels.delete)"
+      },
+      "orSeparator": "或",
+      "newLabel": ["<strong>新建</strong>", "<strong>$t(common:products.honkdex_one)</strong>"],
+      "newAria": "创建新的 $t(common:products.honk_one)",
+      "untitledLabel": "未命名的 $t(common:products.honk_one)",
+      "undoLabel": "$t(common:labels.undo)?"
+    },
+    "notedex": {
+      "contextMenu": {
+        "open": "$t(common:labels.open)",
+        "dupe": "$t(common:labels.duplicate)",
+        "remove": "$t(common:labels.delete)"
+      },
+      "newLabel": "$t(common:products.notedex_one)",
+      "newAria": "创建新的 $t(common:products.note_one)",
+      "untitledLabel": "未命名的 $t(common:products.note_one)",
+      "undoLabel": "$t(instances.honkdex.undoLabel)"
+    },
+    "devdex": {
+      "newAria": "打开 Devdex 开发者面板",
+      "newLabel": "<strong>开发者</strong>面板"
+    }
+  },
+  "battleRecord": {
+    "contextMenu": {
+      "reset": "$t(common:labels.reset)",
+      "hide": "$t(common:labels.hide)"
+    },
+    "wins": "胜",
+    "losses": "负"
+  },
+  "donate": {
+    "aria": "支持 $t(common:products.showdex)",
+    "label": "为 Show<strong>dex</strong> <strong>献上</strong>一份<strong>爱心</strong>",
+    "footnote": {
+      "default": "如果你喜欢这个扩展，请考虑支持我们继续开发",
+      "supporter": "感谢您支持 $t(common:products.showdex)！"
+    }
+  },
+  "footer": {
+    "created": "由 <love /> 创作",
+    "newHonkdex": {
+      "label": "$t(common:products.honkdex_one)",
+      "tooltip": "$t(instances.honkdex.newAria)"
+    },
+    "newNotedex": {
+      "label": "$t(common:products.notedex_one)",
+      "tooltip": "$t(instances.notedex.newAria)"
+    },
+    "settings": {
+      "openLabel": "$t(common:labels.setting_other)",
+      "closeLabel": "$t(common:labels.close)",
+      "openTooltip": "打开 $t(common:products.showdex) 设置",
+      "closeTooltip": "关闭 $t(common:products.showdex) 设置"
+    },
+    "smogon": {
+      "label": "Smogon",
+      "tooltip": "前往 Smogon 论坛讨论"
+    },
+    "github": {
+      "label": "GitHub",
+      "tooltip": "在 GitHub 上查看源代码"
+    },
+    "discord": {
+      "label": "Discord",
+      "tooltip": "加入我们的 Discord 社区！"
+    }
+  },
+  "patronage": {
+    "header": {
+      "closeTooltip": "关闭支持者信息",
+      "defaultTitle": "为 Show<thin>dex</thin> 献上<br /><dash />爱心<dash />",
+      "supporterTitle": "<thin>$t(common:products.showdex)</thin> <heart /><br /><supporter>{{name}}</supporter>"
+    },
+    "paypal": {
+      "name": "PayPal",
+      "description": "所有捐款都是<em>一次性</em>贡献，您将获得最低 $t(patronage.patreon.name) 等级的福利，但不包括活跃赞助者的专属福利。请访问我们的 $t(patronage.patreon.name) 了解具体的福利详情。<em>更新于 {{date}}。</em>",
+      "action": {
+        "aria": "通过 $t(patronage.paypal.name) 捐款",
+        "label": "通过 <strong>$t(patronage.paypal.name)</strong> <strong>捐款</strong>"
+      }
+    },
+    "patreon": {
+      "name": "Patreon",
+      "description": "所有 $t(patronage.patreon.name) 等级都是<em>月度</em>捐款，您将获得比<em>一次性</em>捐款更多的额外福利。请访问我们的 $t(patronage.patreon.name) 了解更多详情。不包含电池。<em>更新于 {{date}}。</em>",
+      "defaultAction": {
+        "aria": "成为赞助者",
+        "label": "成为<strong>赞助者</strong>"
+      },
+      "supporterAction": {
+        "aria": "访问我们的 $t(patronage.patreon.name)",
+        "label": "<strong>访问</strong>我们的 <strong>$t(patronage.patreon.name)</strong>"
+      }
+    }
+  }
+}

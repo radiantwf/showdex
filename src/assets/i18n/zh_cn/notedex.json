@@ -1,0 +1,62 @@
+{
+  "--meta": {
+    "name": "notedex",
+    "version": "1.0.0",
+    "locale": "zh-cn",
+    "created": "2025-10-02T21:30:07.229+0800",
+    "updated": "2025-10-02T21:30:07.229+0800"
+  },
+
+  "contextMenu": {
+    "save": "$t(common:labels.save)",
+    "saving": "$t(common:labels.saving)...",
+    "saved": "$t(common:labels.saved)",
+    "newNotedex": "$t(common:labels.new) $t(common:products.note_one)",
+    "dupeNotedex": "$t(common:labels.duplicate) $t(common:products.note_one)",
+    "openHellodex": "$t(common:products.hellodex_one)",
+    "close": "$t(common:labels.close)"
+  },
+
+  "toolbar": {
+    "name": {
+      "hint": "为此 $t(common:products.note_one) 命名以保存此 $t(common:products.note_one)",
+      "dupe": "{{name}} 的副本"
+    },
+    "save": {
+      "unsaved": "$t(common:labels.save)",
+      "saving": "$t(common:labels.saving)...",
+      "savedRecently": "刚刚$t(common:labels.saved)",
+      "savedAgo": "{{ago}}前$t(common:labels.saved)",
+      "tooltip": "将笔记保存到浏览器的本地存储"
+    },
+    "dupe": {
+      "label": "$t(common:labels.duplicate)",
+      "tooltip": "$t(contextMenu.dupeNotedex)"
+    },
+    "import": {
+      "label": "$t(common:labels.import)",
+      "importedBadge": "$t(common:labels.imported)",
+      "failedBadge": "$t(common:labels.failed)",
+      "tooltip": "从剪贴板导入笔记"
+    },
+    "export": {
+      "label": "$t(common:labels.export)",
+      "exportedBadge": "$t(common:labels.copied)!",
+      "failedBadge": "$t(common:labels.failed)",
+      "tooltip": "导出笔记到剪贴板"
+    },
+    "help": {
+      "label": "$t(common:labels.help)",
+      "insertedBadge": "已插入",
+      "tooltip": "插入帮助信息"
+    },
+    "close": {
+      "label": "$t(common:labels.close)",
+      "tooltip": "立即关闭 $t(common:products.notedex_one)<br />(不会保存！)"
+    }
+  },
+
+  "editor": {
+    "hint": "输入一些内容..."
+  }
+}

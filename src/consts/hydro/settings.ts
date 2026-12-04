@@ -19,7 +19,7 @@ import { reverseObjectKv } from '@showdex/utils/core';
  * @since 1.2.0
  */
 export const DefaultShowdexSettings: ShowdexSettings = {
-  locale: 'en', // falling back to LanguageDetector -- update (2024/07/31): doesn't work properly, so this is fine for now
+  locale: 'zh_cn',
   colorScheme: null,
   forcedColorScheme: 'showdown',
   colorTheme: 'sic',

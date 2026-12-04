@@ -83,6 +83,10 @@
         "fr": {
           "name": "French",
           "description": "Contains French versions of all <em>talents</em>, <em>natures</em>, <em>objets</em>, <em>capacités</em> &amp; Pokémon, sourced from Sykless's <code>pokemon-showdown-fr</code> extension! (All descriptions are still in English.)<br /><br />Also with the help of ChatGPT & Google Translate, the rest of Showdex is also in <em>what we hope you'd excuse</em> our \"French.\" Thanks to Betcheg for the touch-up work!<br /><br /><em>bone apple teeth !</em>"
+        },
+        "zh_cn": {
+          "name": "Simplified Chinese",
+          "description": "Includes a Simplified Chinese interface and Pokémon, ability, nature, item, and move names."
         }
       }
     },

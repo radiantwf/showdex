@@ -4,6 +4,7 @@
  * @since 1.3.0
  */
 
+import { DefaultShowdexSettings } from '@showdex/consts/hydro';
 import {
   type RootState,
   calcdexSlice,
@@ -48,7 +49,7 @@ export abstract class BootdexAdapter {
     // restores) is unrelated to i18n, so a locale that couldn't load shouldn't nuke the user's settings too
     if (!this.i18next) {
       try {
-        this.i18next = await loadI18nextLocales(settings?.locale);
+        this.i18next = await loadI18nextLocales(settings?.locale || DefaultShowdexSettings.locale);
       } catch (error) {
         l.error('Couldn\'t loadI18nextLocales() cuz of', error);
       }
@@ -59,7 +60,7 @@ export abstract class BootdexAdapter {
 
       this.store.dispatch(showdexSlice.actions.updateSettings({
         ...settings,
-        locale: settings.locale || this.i18next?.language || 'en', // fucc it yolo
+        locale: settings.locale || this.i18next?.resolvedLanguage || DefaultShowdexSettings.locale,
       }));
 
       teledex.setDeveloperMode(settings?.developerMode ?? false);

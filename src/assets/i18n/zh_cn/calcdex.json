@@ -1,0 +1,306 @@
+{
+  "--meta": {
+    "name": "calcdex",
+    "version": "1.0.2",
+    "locale": "zh-cn",
+    "created": "2024-01-07T16:00:56.179Z",
+    "updated": "2026-12-05"
+  },
+  "contextMenu": {
+    "switchSides": "切换对战方",
+    "convertHonk": "转换为 $t(common:products.honk_one)",
+    "openHellodex": "$t(common:products.hellodex_one)",
+    "closeOverlay": "$t(common:labels.close)",
+    "closeTab": "关闭标签页",
+    "dumpBugReport": "导出错误报告"
+  },
+  "overlay": {
+    "control": {
+      "activeLabel": "$t(common:labels.close) $t(common:products.calcdex_one)",
+      "inactiveLabel": "$t(common:labels.open) $t(common:products.calcdex_one)"
+    }
+  },
+  "player": {
+    "user": {
+      "aria": "{{position}}方选择器",
+      "defaultName": "玩家 {{index}}",
+      "optionLabel": "P{{index}}",
+      "empty": "无玩家",
+      "selectorTooltip": "切换<strong>{{position}}</strong>方",
+      "buttonTooltip": "查看<strong>{{player}}</strong>的个人资料"
+    },
+    "autoSelect": {
+      "label": "$t(common:labels.auto)",
+      "activeTooltip": "<strong>手动</strong>选择宝可梦",
+      "inactiveTooltip": "<strong>自动</strong>选择宝可梦"
+    },
+    "party": {
+      "aria": "选择{{pokemon}}",
+      "contextMenu": {
+        "activatePokemon": "$t(common:labels.active)",
+        "addPokemon": "$t(common:labels.new)",
+        "dupePokemon": "$t(common:labels.duplicate)",
+        "movePokemon": "移动至{{side}}方",
+        "removePokemon": "$t(common:labels.delete)"
+      }
+    }
+  },
+  "poke": {
+    "info": {
+      "forme": {
+        "aria": "宝可梦选择器",
+        "empty": "$t(pokedex:species.nopokemon)",
+        "smogonTooltip": "在Smogon查看<br /><strong>{{pokemon}}</strong>"
+      },
+      "level": {
+        "aria": "{{pokemon}}的$t(pokedex:headers.level_one)",
+        "label": "Lv",
+        "hint": "???"
+      },
+      "types": {
+        "aria": "{{pokemon}}的$t(pokedex:headers.type_other)"
+      },
+      "teraType": {
+        "aria": "{{pokemon}}的$t(pokedex:headers.teratype_other)",
+        "label": "$t(pokedex:headers.teratype_one)",
+        "emptyLabel": "$t(pokedex:ultimates.tera.2)"
+      },
+      "status": {
+        "aria": "{{pokemon}}的$t(pokedex:stats.hp.1)和异常状态",
+        "resetHpLabel": "$t(common:labels.reset)",
+        "resetStatusLabel": "$t(common:labels.reset)",
+        "unknown": "$t(pokedex:types.unknown.3)",
+        "ok": "$t(pokedex:nonvolatiles.ok.2)",
+        "fnt": "$t(pokedex:nonvolatiles.fnt.2)",
+        "brn": "$t(pokedex:nonvolatiles.brn.2)",
+        "frz": "$t(pokedex:nonvolatiles.frz.2)",
+        "par": "$t(pokedex:nonvolatiles.par.2)",
+        "psn": "$t(pokedex:nonvolatiles.psn.2)",
+        "slp": "$t(pokedex:nonvolatiles.slp.2)",
+        "tox": "$t(pokedex:nonvolatiles.tox.2)"
+      },
+      "preset": {
+        "aria": "{{pokemon}}的可用配置",
+        "label": "配置",
+        "hint": "???",
+        "none": "$t(common:labels.none)",
+        "empty": "无配置",
+        "loading": "$t(common:labels.downloading)...",
+        "autoLabel": "$t(common:labels.auto)",
+        "importLabel": "$t(common:labels.import)",
+        "exportLabel": "$t(common:labels.export)",
+        "exportMultiLabel": "$t(common:labels.all)",
+        "importTooltip": "从剪贴板导入配置",
+        "importedBadge": "$t(common:labels.imported)",
+        "importedMultiBadge": "$t(common:labels.imported) {{count}}",
+        "exportMultiTooltip_one": "$t(common:labels.export) {{count}} 个配置",
+        "exportMultiTooltip_other": "$t(common:labels.export) {{count}} 个配置",
+        "exportedBadge": "$t(common:labels.copied)！",
+        "exportedMultiBadge": "$t(common:labels.copied) {{count}}",
+        "malformedBadge": "格式错误",
+        "mismatchedBadge": "不匹配",
+        "failedBadge": "$t(common:labels.failed)"
+      },
+      "ability": {
+        "aria": "{{pokemon}}可用的$t(pokedex:headers.ability_other)",
+        "label": "$t(pokedex:headers.ability_one)",
+        "hint": "???",
+        "legacyHint": "$t(common:labels.na)",
+        "empty": "$t(pokedex:abilities.noability_other)",
+        "activeLabel": "$t(common:labels.active)",
+        "resetLabel": "$t(common:labels.reset)",
+        "activeTooltip": "停用<strong>{{ability}}</strong>",
+        "inactiveTooltip": "启用<strong>{{ability}}</strong>",
+        "resetTooltip": "重置为已知的<strong>{{ability}}</strong>",
+        "boostedStatLabel": "提升的$t(pokedex:headers.stat_one)",
+        "autoBoostedStat": "$t(common:labels.auto)",
+        "autoBoostedStatLabel": "自动提升已启用"
+      },
+      "nature": {
+        "aria": "{{pokemon}}可用的$t(pokedex:headers.nature_other)",
+        "spreadAria": "{{pokemon}}可用的$t(pokedex:headers.spread_other)",
+        "label": "$t(pokedex:headers.nature_one)",
+        "spreadLabel": "$t(pokedex:headers.spread_one)",
+        "hint": "???",
+        "legacyHint": "$t(common:labels.na)",
+        "customHint": "$t(common:labels.custom)",
+        "empty": "无$t(pokedex:headers.nature_other)",
+        "spreadEmpty": "无$t(pokedex:headers.spread_other)",
+        "natureToggleTooltip": "切换至<strong>$t(pokedex:headers.spread_other)</strong>",
+        "spreadToggleTooltip": "切换至<strong>$t(pokedex:headers.nature_other)</strong>"
+      },
+      "item": {
+        "aria": "{{pokemon}}可用的$t(pokedex:headers.item_other)",
+        "label": "$t(pokedex:headers.item_one)",
+        "hint": "$t(common:labels.none)",
+        "legacyHint": "$t(common:labels.na)",
+        "empty": "$t(pokedex:items.noitem_other)",
+        "defaultPrevEffect": "$t(common:labels.previous)",
+        "resetLabel": "$t(common:labels.reset)",
+        "resetTooltip": "重置为{{effect}}的<strong>{{item}}</strong>"
+      }
+    },
+    "moves": {
+      "label": "$t(pokedex:headers.move_other)",
+      "dmg": "伤害",
+      "nhko": "击倒概率",
+      "na": "$t(common:labels.na)",
+      "immune": "免疫",
+      "failure": "失败",
+      "copiedBadge": "$t(common:labels.copied)！",
+      "tera": {
+        "label": "$t(pokedex:ultimates.tera.2)",
+        "activeTooltip": "恢复为<strong>{{types}}</strong>",
+        "inactiveTooltip": "$t(pokedex:ultimates.tera.1) -> <strong>{{teraType}}</strong>",
+        "availableTooltip": "$t(pokedex:ultimates.tera.2)<strong>可用</strong>",
+        "unavailableTooltip": "$t(pokedex:ultimates.tera.2)<strong>已使用</strong>"
+      },
+      "z": {
+        "label": "$t(pokedex:ultimates.z.2)",
+        "activeTooltip": "停用<strong>$t(pokedex:ultimates.z.0)</strong>",
+        "inactiveTooltip": "启用<strong>$t(pokedex:ultimates.z.0)</strong>"
+      },
+      "dmax": {
+        "label": "{{ultimate}}",
+        "activeTooltip": "停用<strong>{{ultimate}}</strong>",
+        "inactiveTooltip": "启用<strong>{{ultimate}}</strong>",
+        "availableTooltip": "{{ultimate}}<strong>可用</strong>",
+        "unavailableTooltip": "{{ultimate}}<strong>已使用</strong>"
+      },
+      "editor": {
+        "activeLabel": "$t(common:labels.hide)",
+        "inactiveLabel": "$t(common:labels.edit)",
+        "activeTooltip": "关闭<strong>招式编辑器</strong>",
+        "inactiveTooltip": "打开<strong>招式编辑器</strong>",
+        "resetLabel": "$t(common:labels.reset)",
+        "resetTooltip": "重置<strong>{{move}}</strong>为默认值",
+        "faintCounter": {
+          "aria": "{{pokemon}}的倒下队友数量",
+          "label": "倒下数",
+          "resetLabel": "$t(common:labels.reset)",
+          "resetTooltip": "重置为<strong>{{count}}个倒下</strong>"
+        },
+        "category": {
+          "aria": "{{pokemon}}的{{move}}目标能力值覆盖"
+        },
+        "active": {
+          "label": "$t(common:labels.active)",
+          "activeTooltip": "停用<strong>{{move}}</strong>",
+          "inactiveTooltip": "启用<strong>{{move}}</strong>"
+        },
+        "stellar": {
+          "label": "$t(pokedex:types.stellar.0)",
+          "activeTooltip": "停用<strong>$t(pokedex:types.stellar.0)属性一致加成</strong>",
+          "inactiveTooltip": "启用<strong>$t(pokedex:types.stellar.0)属性一致加成</strong>"
+        },
+        "hits": {
+          "aria": "{{pokemon}}的{{move}}攻击次数覆盖",
+          "label_one": "次",
+          "label_other": "次"
+        },
+        "bp": {
+          "aria": "{{pokemon}}的{{move}}$t(pokedex:stats.bp.0)覆盖",
+          "hitAria": "{{pokemon}}的{{move}}第{{hit}}/{{hits}}次命中$t(pokedex:stats.bp.0)覆盖",
+          "label": "{{ultimate}}$t(pokedex:stats.bp.1)"
+        }
+      },
+      "criticalHit": {
+        "activeTooltip": "隐藏<strong>要害攻击</strong>伤害",
+        "inactiveTooltip": "显示<strong>要害攻击</strong>伤害",
+        "label": "要害"
+      },
+      "slot": {
+        "aria": "{{pokemon}}的招式栏位 {{count}}",
+        "hint": "--",
+        "empty": "$t(pokedex:moves.nomove_other)"
+      },
+      "failureReasons": {
+        "rbyRecovery": "由于第一世代的一个漏洞，如果失去的 $t(pokedex:stats.hp.1) 除以 256 的余数是 255，回复招式将会失效。"
+      },
+      "mega": {
+        "label": "$t(pokedex:ultimates.mega.2)",
+        "activeTooltip": "恢复为<strong>{{forme}}</strong>",
+        "inactiveTooltip": "超级进化为<strong>{{forme}}</strong>"
+      }
+    },
+    "stats": {
+      "visibility": {
+        "activeLabel": "$t(common:labels.hide)",
+        "inactiveLabel": "$t(common:labels.show)",
+        "activeTooltip": "隐藏<strong>{{stats}}</strong>",
+        "inactiveTooltip": "显示<strong>{{stats}}</strong>"
+      },
+      "base": {
+        "aria": "{{pokemon}}的{{stat}}种族值",
+        "label": "$t(pokedex:stats.base_one.1)",
+        "resetTooltip": "重置<strong>所有修改过的</strong>$t(pokedex:stats.base_other.0)"
+      },
+      "ivs": {
+        "aria": "{{pokemon}}的{{stat}} {{spread}}",
+        "label": "$t(pokedex:stats.ivs_one.1)",
+        "legacyLabel": "$t(pokedex:stats.dvs_one.1)",
+        "missingTooltip": "未设置<strong>{{spreads}}</strong>！"
+      },
+      "evs": {
+        "aria": "{{pokemon}}的{{stat}}$t(pokedex:stats.evs_one.1)",
+        "label": "$t(pokedex:stats.evs_one.1)",
+        "stat_one": "$t(pokedex:stats.evs_one.1)",
+        "stat_other": "$t(pokedex:stats.evs_other.1)",
+        "validatedTooltip": "有效",
+        "missingTooltip": "没有设置任何 <strong>$t(pokedex:stats.evs_other.1)</strong>！",
+        "unallocatedTooltip": "你有 <strong>{{count}} 个未分配的 $t(pokedex:stats.evs_one.1, { \"count\": {{count}} })</strong>。",
+        "overageTooltip": "已超出<strong>{{max}}</strong>点的限制，当前为<strong>{{count}}点</strong>",
+        "championsLabel": "能力点<smol>数</smol>",
+        "championsAria": "{{pokemon}}的{{stat}}能力点数"
+      },
+      "boosts": {
+        "label": "能力等级"
+      }
+    }
+  },
+  "field": {
+    "yours": "我方",
+    "theirs": "对方",
+    "field": "场地",
+    "screens": "屏障",
+    "conditions": {
+      "lightscreen": "光墙",
+      "reflect": "反射壁",
+      "auroraveil": "极光幕",
+      "helpinghand": "帮助",
+      "flowergift": "花之礼",
+      "friendguard": "友情防守",
+      "battery": "蓄电池",
+      "powerspot": "能量点",
+      "tailwind": "顺风",
+      "leechseed": "寄生种子",
+      "gravity": "重力",
+      "stealthrock": "隐形岩",
+      "spikes": "撒菱"
+    },
+    "spikes": {
+      "aria_one": "设置{{count}}层撒菱",
+      "aria_other": "设置{{count}}层撒菱",
+      "label_one": "{{count}}<times />层",
+      "label_other": "{{count}}<times />层"
+    },
+    "weather": {
+      "aria": "天气状态",
+      "label": "$t(pokedex:headers.weather)",
+      "hint": "$t(common:labels.none)",
+      "legacyHint": "$t(common:labels.na)",
+      "empty": "无天气",
+      "resetLabel": "$t(common:labels.reset)",
+      "resetTooltip": "重置为<strong>{{weather}}</strong>"
+    },
+    "terrain": {
+      "aria": "场地状态",
+      "label": "$t(pokedex:headers.terrain)",
+      "hint": "$t(common:labels.none)",
+      "legacyHint": "$t(common:labels.na)",
+      "empty": "无场地",
+      "resetLabel": "$t(common:labels.reset)",
+      "resetTooltip": "重置为<strong>{{terrain}}</strong>"
+    }
+  }
+}

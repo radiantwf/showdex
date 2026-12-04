@@ -1,0 +1,10 @@
+{
+  "scrollTop": "Scroll to top",
+  "scrollBottom": "Scroll to bottom",
+  "scopeHint": "scope…",
+  "textHint": "text…",
+  "flush": "Flush",
+  "copy": "$t(common:labels.copy)",
+  "clear": "Clear",
+  "close": "$t(common:labels.close)"
+}

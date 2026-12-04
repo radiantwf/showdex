@@ -6,6 +6,7 @@
 
 import * as React from 'react';
 import cx from 'classnames';
+import { useTranslation } from 'react-i18next';
 import { BuildInfo } from '@showdex/components/debug';
 import { TextField } from '@showdex/components/form';
 import { Card, PageContainer } from '@showdex/components/layout';
@@ -48,6 +49,7 @@ const truncateStart = (value: string, max: number) => (
 export const Devdex = ({
   onLeaveRoom,
 }: DevdexProps): React.JSX.Element => {
+  const { t } = useTranslation('devdex');
   const [, force] = React.useReducer((x: number) => x + 1, 0);
   const [minLevel] = React.useState<LoggerLevel>('debug');
   const [scope, setScope] = React.useState('');
@@ -174,7 +176,7 @@ export const Devdex = ({
             <BaseButton
               display="block"
               className={styles.fab}
-              aria-label="Scroll to top"
+              aria-label={t('scrollTop')}
               onPress={() => scrollTo('top')}
             >
               <i className="fa fa-chevron-up" />
@@ -185,7 +187,7 @@ export const Devdex = ({
             <BaseButton
               display="block"
               className={styles.fab}
-              aria-label="Scroll to bottom"
+              aria-label={t('scrollBottom')}
               onPress={() => scrollTo('bottom')}
             >
               <i className="fa fa-chevron-down" />
@@ -197,7 +199,7 @@ export const Devdex = ({
       <Card className={styles.toolbar}>
         <div className={styles.filters}>
           <TextField
-            hint="scope…"
+            hint={t('scopeHint')}
             meta={{}}
             input={{
               name: `${l.scope}:Scope`,
@@ -209,7 +211,7 @@ export const Devdex = ({
           />
 
           <TextField
-            hint="text…"
+            hint={t('textHint')}
             meta={{}}
             input={{
               name: `${l.scope}:Text`,
@@ -224,21 +226,21 @@ export const Devdex = ({
         <div className={styles.actions}>
           <ToggleButton
             className={styles.actionButton}
-            label="Flush"
+            label={t('flush')}
             absoluteHover
             onPress={() => void teledex.flush({ to: 'file' })}
           />
 
           <ToggleButton
             className={styles.actionButton}
-            label="Copy"
+            label={t('copy')}
             absoluteHover
             onPress={() => void teledex.flush({ to: 'clipboard' })}
           />
 
           <ToggleButton
             className={styles.actionButton}
-            label="Clear"
+            label={t('clear')}
             absoluteHover
             onPress={() => void teledex.clear()}
           />
@@ -249,7 +251,7 @@ export const Devdex = ({
             onPress={onLeaveRoom}
           >
             <i className="fa fa-close" />
-            <span>Close</span>
+            <span>{t('close')}</span>
           </ToggleButton>
         </div>
       </Card>

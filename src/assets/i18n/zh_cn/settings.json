@@ -1,0 +1,618 @@
+{
+  "--meta": {
+    "name": "settings",
+    "version": "1.0.3",
+    "locale": "zh-cn",
+    "created": "2024-04-18T12:29:07.229+0800",
+    "updated": "2026-12-05"
+  },
+  "pane": {
+    "header": {
+      "title": "$t(common:labels.setting_other)",
+      "import": {
+        "label": "$t(common:labels.import)",
+        "undoLabel": "$t(common:labels.undo)?",
+        "importedBadge": "$t(common:labels.imported)",
+        "failedBadge": "$t(common:labels.failed)",
+        "tooltip": "从剪贴板导入设置"
+      },
+      "export": {
+        "label": "$t(common:labels.export)",
+        "exportedBadge": "$t(common:labels.copied)!",
+        "failedBadge": "$t(common:labels.failed)",
+        "tooltip": "将设置导出到剪贴板"
+      },
+      "defaults": {
+        "label": "$t(common:labels.default_other)",
+        "exportedBadge": "$t(common:labels.copied)!",
+        "failedBadge": "$t(common:labels.failed)",
+        "tooltip": "将默认值导出到剪贴板"
+      },
+      "close": {
+        "label": "$t(common:labels.close)",
+        "tooltip": "关闭 $t(common:products.showdex) 设置"
+      }
+    },
+    "sections": {
+      "primary": {
+        "general": "常规",
+        "presets": "预设",
+        "autoFeatures": "自动功能",
+        "metagame": "OM & LC 支持",
+        "visibility": "显示/隐藏",
+        "showdex": "$t(common:products.showdex)",
+        "hellodex": "$t(common:products.hellodex_one)",
+        "calcdex": "$t(common:products.calcdex_one)",
+        "honkdex": "$t(common:products.honkdex_one)",
+        "showdown": "$t(common:products.showdown)"
+      },
+      "secondary": {
+        "advanced": "高级",
+        "behavior": "行为",
+        "experimental": "实验",
+        "interface": "界面",
+        "matchup_one": "对战",
+        "matchup_other": "对战",
+        "panel": "面板标签",
+        "presets": "配置",
+        "special": "特殊",
+        "tooltips": "提示"
+      }
+    },
+    "footer": {
+      "message": "功能开发中，敬请期待"
+    }
+  },
+  "showdex": {
+    "locale": {
+      "label": "语言",
+      "tooltip": {
+        "author": "作者：{{name}}",
+        "updated": "<em>更新于 {{date}}</em>"
+      },
+      "options": {
+        "en": {
+          "name": "English",
+          "description": "标准版本。"
+        },
+        "fr": {
+          "name": "French",
+          "description": "包含所有<em>特性</em>、<em>性格</em>、<em>道具</em>、<em>招式</em>和宝可梦的法语版本，源自 Sykless 的 <code>pokemon-showdown-fr</code> 扩展！（所有描述仍为英文。）<br /><br />在 ChatGPT 和谷歌翻译的帮助下，Showdex 的其他部分也已翻译成\"我们希望你能原谅的\"法语。感谢 Betcheg 的修改工作！<br /><br /><em>祝您使用愉快！</em>"
+        },
+        "zh_cn": {
+          "name": "简体中文",
+          "description": "包含简体中文界面及宝可梦、特性、性格、道具和招式名称。<br /><br />感谢社区贡献者的翻译工作！"
+        }
+      }
+    },
+    "forcedColorScheme": {
+      "label": "颜色模式",
+      "options": {
+        "showdown": {
+          "label": "$t(common:products.showdown)",
+          "tooltip": "跟随 $t(common:products.showdown) 的主题设置"
+        },
+        "light": {
+          "label": "浅色",
+          "tooltip": "强制使用浅色主题，忽略 $t(common:products.showdown) 的主题设置"
+        },
+        "dark": {
+          "label": "深色",
+          "tooltip": "强制使用深色主题，忽略 $t(common:products.showdown) 的主题设置"
+        }
+      }
+    },
+    "colorTheme": {
+      "label": "主题风格",
+      "options": {
+        "sic": {
+          "label": "标准",
+          "tooltip": "标准配色主题"
+        },
+        "mina": {
+          "label": "Mina",
+          "tooltip": "\"我的 Showdex 在哪里？？？？？<br />……顺便能把它变成粉色吗\" <ndash /><em>鬼脸</em>, 2023<br />ಠ╭╮ಠ"
+        }
+      }
+    },
+    "glassyTerrain": {
+      "label": "毛玻璃效果",
+      "tooltip": "启用后，所有 $t(common:products.showdex) 面板（包括<strong>悬浮模式</strong>下的 $t(common:products.calcdex_other)）将应用背景模糊效果。<br /><br />注意：此功能可能会占用较多系统资源，在低配置设备上可能导致卡顿。<br /><br />请谨慎启用！"
+    },
+    "developerMode": {
+      "label": "开发者模式",
+      "tooltip": "<em>解锁开发者工具。</em><br /><em>启用 Devdex 日志面板，以及 Teledex 的完整调试级日志记录，便于排查问题。</em>"
+    }
+  },
+  "hellodex": {
+    "openOnStart": {
+      "label": "启动时自动打开",
+      "tooltip": "<em>此功能正在开发中！</em><br /><em>如果你在想禁用后如何再次访问这些设置...</em><br /><em>敬请期待！</em>"
+    },
+    "focusRoomsRoom": {
+      "label": "显示聊天室面板",
+      "tooltip": "在 $t(common:products.showdown) 首次启动时显示默认聊天室面板。禁用此选项不会自动切换到 $t(common:products.hellodex_one) 标签。<br /><br />此设置对<strong>单面板</strong>用户无效。"
+    },
+    "showBattleRecord": {
+      "label": "显示对战记录",
+      "tooltip": "在 $t(common:products.hellodex_one) 中显示胜负记录（仅供参考）。<br /><br />仅统计当前 $t(common:products.showdown) 会话中你参与的对战（不包括观战）。刷新页面后将重置为 0胜-0负。"
+    },
+    "showDonateButton": {
+      "label": "显示赞助按钮",
+      "tooltip": "在 $t(common:products.hellodex_one) 中显示赞助按钮。<br /><br />如果你看到这个选项，说明你对我们来说很特别，或者你是位高手。无论如何，你可以随时关闭它。"
+    }
+  },
+  "calcdex": {
+    "openOnStart": {
+      "label": "何时打开",
+      "options": {
+        "playing": {
+          "label": "对战时",
+          "tooltip": "仅在你参与的对战中打开"
+        },
+        "spectating": {
+          "label": "观战时",
+          "tooltip": "仅在你观看的对战中打开"
+        },
+        "always": {
+          "label": "始终",
+          "tooltip": "在所有对战中打开"
+        },
+        "never": {
+          "label": "从不",
+          "tooltip": "在<em>任何</em>情况下都不打开"
+        }
+      }
+    },
+    "openAs": {
+      "label": "打开方式",
+      "options": {
+        "panel": {
+          "label": "面板标签",
+          "tooltip": "如果空间允许，将作为右侧的面板标签打开。否则，标签将填满屏幕。只要对战标签保持打开状态，就会进行同步。<br /><br />推荐给<em>左右面板</em>用户。"
+        },
+        "overlay": {
+          "label": "悬浮模式",
+          "tooltip": "作为对战信息栏的覆盖层打开。初始隐藏，直到你在对战控制中点击<em>打开 $t(common:products.calcdex_one)</em>。<br /><br />对战关闭后，嵌入的 $t(common:products.calcdex_one) 将从内存中清除，此时无法从 $t(common:products.hellodex_one) 重新打开。<br /><br />推荐<em>单面板</em>用户或游戏时需要浏览聊天室的用户使用。"
+        },
+        "showdown": {
+          "label": "自动",
+          "tooltip": "如果你的 $t(common:products.showdown) 布局使用<em>左右面板</em>，则使用<strong>面板标签</strong>；如果使用<em>单面板</em>，则使用<strong>悬浮模式</strong>。<br /><br />将鼠标悬停在具体选项上可了解更多信息。"
+        }
+      }
+    },
+    "openOnPanel": {
+      "label": "打开位置",
+      "options": {
+        "left": {
+          "label": "左侧面板",
+          "tooltip": "在<strong>左侧</strong>打开 $t(common:products.calcdex_one) 面板标签，无论对战配置在哪一侧打开。<br /><br />不影响使用<strong>悬浮模式</strong>的 $t(common:products.calcdex_other)。"
+        },
+        "right": {
+          "label": "右侧面板",
+          "tooltip": "在<strong>右侧</strong>打开 $t(common:products.calcdex_one) 面板标签，无论对战配置在哪一侧打开。<br /><br />不影响使用<strong>悬浮模式</strong>的 $t(common:products.calcdex_other)。"
+        },
+        "showdown": {
+          "label": "自动",
+          "tooltip": "如果你的对战在 $t(common:products.showdown) 中配置为在<em>左侧</em>打开，则在<strong>右侧</strong>打开 $t(common:products.calcdex_one) 面板标签，反之亦然。<br /><br />不影响使用<strong>悬浮模式</strong>的 $t(common:products.calcdex_other)。"
+        }
+      }
+    },
+    "closeOn": {
+      "label": "何时关闭标签",
+      "options": {
+        "battle-end": {
+          "label": "对战结束时",
+          "tooltip": "对战结束后关闭 $t(common:products.calcdex_one) 面板标签。<br /><br />除非启用了<em>关闭时清理内存</em>，否则可从 $t(common:products.hellodex_one) 重新打开已关闭的标签。<br /><br />不影响使用<strong>悬浮模式</strong>的 $t(common:products.calcdex_other)。"
+        },
+        "battle-tab": {
+          "label": "对战标签关闭时",
+          "tooltip": "当对战标签关闭时，关闭 $t(common:products.calcdex_one) 面板标签。<br /><br />除非启用了<em>关闭时清理内存</em>，否则可以从 $t(common:products.hellodex_one) 重新打开已关闭的标签。<br /><br />不影响使用<strong>悬浮模式</strong>的 $t(common:products.calcdex_other)。"
+        },
+        "never": {
+          "label": "从不",
+          "tooltip": "禁用基于对战状态自动关闭 $t(common:products.calcdex_one) 面板标签。<br />需要手动关闭 $t(common:products.calcdex_one)。<br /><br />除非启用了<em>关闭时清理内存</em>，否则可以从 $t(common:products.hellodex_one) 重新打开已关闭的标签。<br /><br />不影响使用<strong>悬浮模式</strong>的 $t(common:products.calcdex_other)。"
+        }
+      }
+    },
+    "destroyOnClose": {
+      "label": "关闭时清理内存",
+      "tooltip": "对战结束后清理 $t(common:products.calcdex_one) 使用的内存。一旦清理，$t(common:products.calcdex_one) 不能从 $t(common:products.hellodex_one) 重新打开。<br /><br />启用此功能可能会提高低配置机器的性能。<br /><br />不影响使用<strong>悬浮模式</strong>的 $t(common:products.calcdex_other)。"
+    },
+    "downloadPresets": {
+      "label": "下载预设",
+      "options": {
+        "smogon": {
+          "label": "Smogon",
+          "tooltip": "下载最新的 Smogon 预设配置，适用于 OU 等非随机对战模式。将下载当前世代所有可用规则的全部预设。<br /><br />禁用此功能可能会提高低配置设备的性能。"
+        },
+        "randoms": {
+          "label": "随机",
+          "tooltip": "下载最新的官方随机对战预设，这些预设来自一个轮换池，其中部分包含特定世代的专属配置。对非官方规则（如 Randomized Format Spotlight）的支持可能有限或不存在。<br /><br />禁用此功能可能会<em>稍微</em>提高低配置设备的性能。"
+        },
+        "usage": {
+          "label": "Showdown 推荐",
+          "tooltip": "下载最新的 $t(common:products.showdown) 标准规则使用率数据和随机池概率，这些数据会显示在特性、道具和招式旁边。<br /><br />此外，在非随机规则中，将提供一个基于使用率数据生成的额外预设，称为<em>Showdown 推荐</em>。<br /><br />禁用此功能可能会<em>略微</em>提高低配置设备的性能。"
+        }
+      }
+    },
+    "presetDisplaySyntax": {
+      "label": "PokéPaste 显示语法",
+      "options": {
+        "classic": {
+          "label": "旧语法",
+          "tooltip": "以 Showdown 旧版客户端使用的旧语法显示与导出 PokéPaste。即使选择此项，仍可导入<strong>$t(calcdex.presetDisplaySyntax.options.preact.label)</strong>。"
+        },
+        "preact": {
+          "label": "新语法",
+          "tooltip": "以 Showdown 重写版客户端使用的新语法显示与导出 PokéPaste。即使选择此项，仍可导入<strong>$t(calcdex.presetDisplaySyntax.options.classic.label)</strong>。"
+        },
+        "auto": {
+          "label": "$t(common:labels.auto)",
+          "tooltip": "根据检测到的 Showdown 客户端，在<strong>$t(calcdex.presetDisplaySyntax.options.classic.label)</strong>或<strong>$t(calcdex.presetDisplaySyntax.options.preact.label)</strong>之间自动选择显示与导出的 PokéPaste 语法。无论选择哪种语法，导入都仍然可用。<br /><br />（顺便说一下，你正在使用 {{host}}！）",
+          "hosts": {
+            "bad": "不兼容客户端",
+            "classic": "Showdown 原版客户端",
+            "preact": "Showdown 重写版客户端"
+          }
+        }
+      }
+    },
+    "maxPresetAge": {
+      "label": "缓存设置",
+      "options": {
+        "$count": {
+          "label_one": "{{count}} 天",
+          "label_other": "{{count}} 天",
+          "label_interval": "(7)[1 周];(14)[2 周];(21)[3 周];(30-31)[1 个月];",
+          "tooltip": "下载预设并在 <strong>$t(calcdex.maxPresetAge.options.$count.label, { \"count\": {{count}} })</strong> 内重复使用，在多个 $t(common:products.showdown) 会话间保持。<br /><br />启用此功能可能会提升 $t(common:products.calcdex_one) 的初始化性能。"
+        },
+        "0": {
+          "label": "从不",
+          "tooltip": "每个会话下载一次预设，但不在会话间保存。这意味着下次打开 $t(common:products.showdown) 时将重新下载预设。<br /><br />如果缓存中已有预设，选择此选项将<strong>清除</strong>整个缓存。<br /><br />这是 v1.1.6 之前的默认行为。<br />（顺便说一下，你当前的版本是 v{{version}}！）"
+        }
+      }
+    },
+    "includeTeambuilder": {
+      "label": "包含队伍构建器",
+      "options": {
+        "teams": {
+          "label": "队伍",
+          "tooltip": "仅包含你本地存储的队伍构建器中的<strong>队伍</strong>，不包括盒子。这些预设将在你和对手（或观战目标）的宝可梦设置下拉菜单中可用。<br /><br />名称以 \"Untitled\" 开头的队伍或招式为空/未完成 $t(pokedex:stats.evs_other.1) 的宝可梦（如果适用）将被忽略。"
+        },
+        "boxes": {
+          "label": "盒子",
+          "tooltip": "仅包含你本地存储的队伍构建器中的<strong>盒子</strong>，不包括队伍。这些预设将在你和对手（或观战目标）的宝可梦设置下拉菜单中可用。<br /><br />盒子中招式为空/未完成 $t(pokedex:stats.evs_other.1) 的宝可梦（如果适用）将被忽略。"
+        },
+        "always": {
+          "label": "全部",
+          "tooltip": "包含你本地存储的队伍构建器中的<strong>队伍和盒子</strong>。这些预设将在你和对手（或观战目标）的宝可梦设置下拉菜单中可用。<br /><br />名称以 \"Untitled\" 开头的队伍或招式为空/未完成 $t(pokedex:stats.evs_other.1) 的宝可梦（如果适用）将被忽略。"
+        },
+        "never": {
+          "label": "从不",
+          "tooltip": "忽略你本地存储的队伍构建器中的队伍和盒子预设。"
+        }
+      }
+    },
+    "includePresetsBundles": {
+      "label": "已加载的预设包",
+      "tooltip": {
+        "author": "作者：{{name}}",
+        "updated": "<em>更新于 {{date}}</em>"
+      }
+    },
+    "includeOtherMetaPresets": {
+      "label": "始终包含其他模式预设",
+      "tooltip": "在 OU 和 VGC {{year}} 等有合法性限制的规则中，也显示来自平衡改版（BH）、几乎任意特性（AAA）等其他对战模式（OM）的可用预设。"
+    },
+    "prioritizePresetSource": {
+      "label": "首选配置",
+      "options": {
+        "smogon": {
+          "label": "Smogon",
+          "tooltip": "优先使用 预设包/Smogon官方 的配置，优先于<em>Showdown 推荐</em>和队伍构建器的队伍/盒子。"
+        },
+        "usage": {
+          "label": "使用率",
+          "tooltip": "优先使用 <em>Showdown 推荐</em> 配置，优先于 预设包/Smogon官方和队伍构建器的队伍/盒子。不适用于随机对战模式。"
+        },
+        "storage": {
+          "label": "队伍构建器",
+          "tooltip": "优先使用队伍构建器中的队伍/盒子配置，优先于 预设包/Smogon官方和 <em>Showdown 推荐</em>。不适用于随机对战模式。"
+        }
+      }
+    },
+    "autoImportTeamSheets": {
+      "label": "导入队伍表",
+      "tooltip": "导入并应用来自公开队伍表（OTS）、标准 VGC 格式或 <code>!showteam</code> $t(common:products.showdown) 聊天命令的设置。<br /><br />注意：OTS 可能会省略数值分配（即 $t(pokedex:stats.ivs_other.1)、$t(pokedex:stats.evs_other.1) 和性格）。在这种情况下，OTS 不会被转换为队伍预设，而是作为已公开信息供其他预设的数值分配使用。"
+    },
+    "authPosition": {
+      "label": "己方宝可梦位置",
+      "options": {
+        "top": {
+          "label": "顶部",
+          "tooltip": "在对战中，无论 $t(common:products.showdown) 的玩家顺序如何，你的宝可梦都将显示在<strong>上半部分</strong>。<br /><br />观战模式下无效，将使用 $t(common:products.showdown) 的默认排序。"
+        },
+        "bottom": {
+          "label": "底部",
+          "tooltip": "在对战中，无论 $t(common:products.showdown) 的玩家顺序如何，你的宝可梦都将显示在<strong>下半部分</strong>。<br /><br />观战模式下无效，将使用 $t(common:products.showdown) 的默认排序。"
+        },
+        "auto": {
+          "label": "自动",
+          "tooltip": "你的宝可梦位置将跟随 $t(common:products.showdown) 的玩家顺序，<em>玩家 1</em> 在<strong>$t(calcdex.authPosition.options.top.label)</strong>，<em>玩家 2</em> 在<strong>$t(calcdex.authPosition.options.bottom.label)</strong>。<br /><br />观战模式下无效，将使用 $t(common:products.showdown) 的默认排序。"
+        }
+      }
+    },
+    "defaultAutoSelect": {
+      "label": "自动切换宝可梦",
+      "options": {
+        "auth": {
+          "label": "己方",
+          "tooltip": "自动切换到你场上的活跃宝可梦。禁用此选项不会完全禁用自动切换功能，只是初始状态下关闭。"
+        },
+        "player": {
+          "label": "对手",
+          "tooltip": "自动切换到对手（或观战目标）场上的活跃宝可梦。禁用此选项不会完全禁用自动切换功能，只是初始状态下关闭。"
+        }
+      }
+    },
+    "lockAuthGenetics": {
+      "label": "显示己方宝可梦的",
+      "options": {
+        "base": {
+          "label": "$t(pokedex:stats.base_one.1)",
+          "tooltip": "始终显示你的宝可梦的 $t(pokedex:stats.base_other.0)。禁用此选项将隐藏 $t(pokedex:stats.base_other.0)，直到点击<em>$t(common:labels.show)</em>。"
+        },
+        "iv": {
+          "label": "$t(pokedex:stats.ivs_other.1)",
+          "tooltip": "始终显示你的宝可梦的 $t(pokedex:stats.ivs_other.0)。同样适用于旧世代的 $t(pokedex:stats.ivs_other.0)。禁用此选项将隐藏 $t(pokedex:stats.ivs_other.0)，直到点击<em>$t(common:labels.show)</em>。"
+        },
+        "ev": {
+          "label": "$t(pokedex:stats.evs_other.1)",
+          "tooltip": "始终显示你的宝可梦的 $t(pokedex:stats.evs_other.0)。在旧世代中仅当启用了<em>$t(calcdex.showLegacyEvs.label)</em>时有效。禁用此选项将隐藏 $t(pokedex:stats.evs_other.0)，直到点击<em>$t(common:labels.show)</em>。"
+        }
+      }
+    },
+    "lockPlayerGenetics": {
+      "label": "显示对手宝可梦的",
+      "options": {
+        "base": {
+          "label": "$t(pokedex:stats.base_one.1)",
+          "tooltip": "始终显示对手（或观战目标）宝可梦的 $t(pokedex:stats.base_other.0)。禁用此选项将隐藏 $t(pokedex:stats.base_other.0)，直到点击<em>$t(common:labels.show)</em>。"
+        },
+        "iv": {
+          "label": "$t(pokedex:stats.ivs_other.1)",
+          "tooltip": "始终显示对手（或观战目标）宝可梦的 $t(pokedex:stats.ivs_other.0)。同样适用于旧世代的 $t(pokedex:stats.ivs_other.0)。禁用此选项将隐藏 $t(pokedex:stats.ivs_other.0)，直到点击<em>$t(common:labels.show)</em>。"
+        },
+        "ev": {
+          "label": "$t(pokedex:stats.evs_other.1)",
+          "tooltip": "始终显示对手（或观战目标）宝可梦的 $t(pokedex:stats.evs_other.0)。在旧世代中仅当启用了<em>$t(calcdex.showLegacyEvs.label)</em>时有效。禁用此选项将隐藏 $t(pokedex:stats.evs_other.0)，直到点击<em>$t(common:labels.show)</em>。"
+        }
+      }
+    },
+    "showPlayerRatings": {
+      "label": "显示天梯分",
+      "tooltip": "在玩家用户名旁显示其天梯分（如果可用）。"
+    },
+    "openSmogonPage": {
+      "label": "链接到 Smogon 图鉴",
+      "tooltip": "点击宝可梦图标时，在新窗口打开该宝可梦的 Smogon 图鉴页面。"
+    },
+    "showNicknames": {
+      "label": "显示昵称",
+      "tooltip": "显示宝可梦的昵称（如果有）。"
+    },
+    "forceNonVolatile": {
+      "label": "始终显示状态",
+      "tooltip": "始终显示宝可梦的非易失性状态（例如 $t(pokedex:nonvolatiles.brn.2)、$t(pokedex:nonvolatiles.par.2) 等），即使它没有状态异常，在这种情况下会显示 \"$t(pokedex:nonvolatiles.ok.2)\"。"
+    },
+    "showSpreadsFirst": {
+      "label": "优先显示数值分配",
+      "tooltip": "当宝可梦的当前预设或使用率数据中有可用的数值分配时，优先显示数值分配（而不是性格）。<br /><br />当有可用的数值分配时，无论此设置如何，都会显示一个在数值分配和性格之间切换的按钮。"
+    },
+    "defaultAutoMoves": {
+      "label": "自动填充招式",
+      "tooltip": "在对战中，根据对手（或观战目标）宝可梦实际使用的招式，自动更新招式列表，替换默认招式。"
+    },
+    "defaultAutoPreset": {
+      "label": "自动预测配置",
+      "tooltip": "根据对手（或观战目标）宝可梦的<strong>可用预设</strong>和对战中揭示的信息，自动判断并切换到最可能的预设。<br /><br />当猜测范围缩小到单一预设时，预设下拉列表中的<em>$t(common:labels.auto)</em>开关将变为<green>{{color}}</green>（或你的<strong>$t(calcdex.nhkoColors.label)</strong>中的第一个颜色）。否则，开关将保持<blue>蓝色</blue>，选中时将暂时禁用自动预设选择。<br /><br />这是该功能的<strong>初步</strong>实现，目前仅包含第一阶段：已揭示信息的判断。此外，它只能使用可用的预设内容，因此猜测的准确性取决于可用的预设数据。<strong>请谨慎使用此功能！</strong>",
+      "green": "绿色"
+    },
+    "enableQuickEditor": {
+      "label": "快速编辑招式效果",
+      "tooltip": "允许快速编辑多段攻击招式的命中次数（如<em>冰锥</em>）以及切换<em>力量交换</em>的激活状态。"
+    },
+    "showNonDamageRanges": {
+      "label": "显示零伤害范围",
+      "tooltip": "显示伤害范围为<strong>$t(calcdex:poke.moves.na)</strong>或<strong>$t(calcdex:poke.moves.immune)</strong>的情况。"
+    },
+    "includeHazardsDamage": {
+      "label": "在 NHKO 中包含场地陷阱",
+      "tooltip": "在 \"$t(calcdex:poke.moves.nhko)\" 列中计算 NHKO 概率时，包含来自场地陷阱（如<em>隐形岩</em>）的伤害。"
+    },
+    "includeEotDamage": {
+      "label": "在 NHKO 中包含回合末效果",
+      "tooltip": "在 \"$t(calcdex:poke.moves.nhko)\" 列中计算 NHKO 概率时，包含回合末效果造成的伤害，例如 $t(pokedex:nonvolatiles.brn.2) 非易失性状态和<em>沙暴</em>天气。<br /><br />二次效果（如<em>毅力</em>特性带来的 $t(pokedex:stats.atk.1) 提升）无论此设置如何，仍会在伤害计算中考虑。"
+    },
+    "showTooltips": {
+      "label": "显示提示",
+      "options": {
+        "ui": {
+          "label": "$t(pane.sections.secondary.interface)",
+          "tooltip": "当鼠标悬停在界面按钮上时显示说明提示（如本提示）。<br /><br />如果你已经熟悉 $t(common:products.calcdex_one) 的所有功能，可以禁用此选项。"
+        },
+        "preset": {
+          "label": "$t(calcdex:poke.info.preset.label)",
+          "tooltip": "在下拉列表中显示鼠标悬停的预设的详细信息。"
+        },
+        "ability": {
+          "label": "$t(pokedex:headers.ability_one)",
+          "tooltip": "在下拉列表中，当鼠标悬停在特性上时显示其简短描述。"
+        },
+        "item": {
+          "label": "$t(pokedex:headers.item_one)",
+          "tooltip": "在下拉列表中，当鼠标悬停在道具上时显示其简短描述。"
+        },
+        "move": {
+          "label": "$t(pokedex:headers.move_one)",
+          "tooltip": "在下拉列表中，当鼠标悬停在招式上时显示其简短描述和基本信息（如属性、分类、威力等）。"
+        },
+        "matchup": {
+          "label": "$t(pane.sections.secondary.matchup_one)",
+          "tooltip": "当鼠标悬停在伤害范围上时，显示来自原始伤害计算器的对战描述。"
+        },
+        "field": {
+          "label": "$t(pokedex:headers.field)",
+          "tooltip": "当鼠标悬停在场地部分的场地、天气和地形上时，显示简短描述。"
+        }
+      }
+    },
+    "prettifyMatchupDescription": {
+      "label": "美化对战描述",
+      "tooltip": "通过添加适当的格式和间距，使对战描述更易于阅读。"
+    },
+    "copyMatchupDescription": {
+      "label": "点击复制对战信息",
+      "tooltip": "点击伤害范围时，将<em>未美化的</em>（如果启用）<em>原始</em>对战描述复制到剪贴板。<br /><br />如果你更喜欢在屏幕上突出显示正在阅读的内容，可以禁用此选项。"
+    },
+    "showMatchupDamageAmounts": {
+      "label": "显示伤害量",
+      "options": {
+        "always": {
+          "label": "始终",
+          "tooltip": "始终在对战提示中显示可能的伤害量。"
+        },
+        "nfe": {
+          "label": "未完全进化",
+          "tooltip": "仅在对战提示中显示未完全进化（NFE）宝可梦之间的可能伤害量。"
+        },
+        "never": {
+          "label": "从不",
+          "tooltip": "从不在对战提示中显示可能的伤害量。"
+        }
+      }
+    },
+    "formatMatchupDamageAmounts": {
+      "label": "伤害量百分比",
+      "tooltip": "合并显示相同伤害值的不同随机数结果。<br /><br />如果有超过 5 个不同的伤害值，将不显示百分比以避免列表过长。"
+    },
+    "editPokemonTypes": {
+      "label": "编辑宝可梦属性",
+      "options": {
+        "always": {
+          "label": "始终",
+          "tooltip": "点击时允许编辑宝可梦的属性"
+        },
+        "meta": {
+          "label": "其他模式",
+          "tooltip": "仅在非标准的其他对战模式（OM）规则中允许编辑宝可梦的属性"
+        },
+        "never": {
+          "label": "从不",
+          "tooltip": "禁止编辑宝可梦的属性"
+        }
+      }
+    },
+    "allowIllegalSpreads": {
+      "label": "允许非法 $t(pokedex:stats.ivs_other.1)/$t(pokedex:stats.evs_other.1)",
+      "options": {
+        "always": {
+          "label": "始终",
+          "tooltip": "在任何规则中都允许非法的 $t(pokedex:stats.ivs_other.1)/$t(pokedex:stats.evs_other.1)。<br /><br />这不适用于旧版游戏中的 $t(pokedex:stats.dvs_other.1)，其中仍将强制执行<strong>15</strong>的限制。<br /><br />最低可能值为<strong>0</strong>，最高值设为<strong>999</strong>。"
+        },
+        "meta": {
+          "label": "其他模式",
+          "tooltip": "仅在非标准的其他对战模式（OM）规则中允许非法的 $t(pokedex:stats.ivs_other.1)/$t(pokedex:stats.evs_other.1)。<br /><br />将鼠标悬停在<strong>$t(calcdex.allowIllegalSpreads.options.always.label)</strong>选项上，了解更多关于非法分布的信息。"
+        },
+        "never": {
+          "label": "从不",
+          "tooltip": "在任何规则中都不允许非法的 $t(pokedex:stats.ivs_other.1)/$t(pokedex:stats.evs_other.1)。<br /><br />$t(pokedex:stats.ivs_other.1) 的范围为<strong>0-31</strong>；$t(pokedex:stats.evs_other.1) 的范围为<strong>0-252</strong>。"
+        }
+      }
+    },
+    "showBaseStats": {
+      "label": "编辑 $t(pokedex:stats.base_other.0)",
+      "options": {
+        "always": {
+          "label": "始终",
+          "tooltip": "在宝可梦的状态表中启用 $t(pokedex:stats.base_one.0) 的编辑。<br /><br />最低可能值为<strong>1</strong>，最高值设为<strong>999</strong>。"
+        },
+        "meta": {
+          "label": "其他模式",
+          "tooltip": "仅在非标准的其他对战模式（OM）规则中启用 $t(pokedex:stats.base_one.0) 的编辑。<br /><br />将鼠标悬停在<strong>$t(calcdex.showBaseStats.options.always.label)</strong>选项上，了解更多关于 $t(pokedex:stats.base_one.0) 编辑的信息。"
+        },
+        "never": {
+          "label": "从不",
+          "tooltip": "隐藏宝可梦的 $t(pokedex:stats.base_other.0)。"
+        }
+      }
+    },
+    "resetDirtyBoosts": {
+      "label": "同步时重置能力等级",
+      "tooltip": "在对战同步期间，将所有修改过的能力等级重置为对战中报告的值。这与点击每个蓝色的能力等级效果相同，只是自动执行。<br /><br />如果你经常忘记在回合之间重置宝可梦的能力等级，推荐使用此设置。<br /><br />（有趣的事实：能力等级历史上是唯一在设计上在同步之间保持的用户修改值，因此有了这个设置。）"
+    },
+    "showLegacyEvs": {
+      "label": "旧版游戏努力值",
+      "tooltip": "在旧版游戏中显示努力值，允许你为每个宝可梦编辑它们。<br /><br />一些设置（尤其是在随机对战中）可能会为某些状态指定 0 努力值，这可能有助于你了解。<br /><br />尽管在第三世代（ADV）中引入，努力值在技术上存在于之前的旧版游戏中，通常称为<em>能力经验值</em>。由于伤害公式中的四舍五入效应，这个旧系统和现代的努力值影响的结果伤害大致相同。"
+    },
+    "lockUsedTera": {
+      "label": "太晶化后锁定按钮",
+      "tooltip": "一旦玩家使用了招式表中的<em>太晶化</em>切换按钮，就会锁定该按钮，防止所有宝可梦在对战结束前手动切换。<br /><br />这可能有助于记住玩家是否仍能够进行太晶化。<br /><br />在不支持太晶化的规则或已结束的对战中无效。"
+    },
+    "showAllOptions": {
+      "label": "显示非法特性和招式",
+      "tooltip": "允许在 OU 和随机对战等合法锁定的规则中选择所有可能的特性和招式。"
+    },
+    "expandFieldControls": {
+      "label": "显示额外场地状态",
+      "tooltip": "显示额外的场地状态控制选项，如<em>隐形岩</em>和<em>撒菱</em>，这些选项通常在对战中会被隐藏。"
+    },
+    "nhkoLabels": {
+      "label": "显示必杀回合数标签"
+    },
+    "nhkoColors": {
+      "label": "必杀回合数颜色代码"
+    },
+    "followBattleTab": {
+      "label": "跟随对战标签页",
+      "tooltip": "切换对战标签页时，另一侧面板会切换到该场对战的 $t(common:products.calcdex_one)。<br /><br />仅在另一侧面板已显示 $t(common:products.calcdex_one) 时切换。$t(common:products.hellodex_one) 和聊天室不受影响。<br /><br />此设置对<strong>$t(settings:calcdex.openAs.options.overlay.label)</strong>和 Showdown 单面板模式无效。"
+    }
+  },
+  "honkdex": {
+    "visuallyEnabled": {
+      "label": "启用 $t(common:products.honkdex_one)",
+      "tooltip": "启用<em>$t(common:products.honkdex_one)</em>，一个对战外的伤害计算器。你可以在 $t(common:products.hellodex_one) 中查看和编辑之前保存的计算（称为<em>$t(common:products.honk_other)</em>）。<br /><br />禁用此功能只会隐藏 $t(common:products.honkdex_one) 功能，已保存的计算仍会保留在浏览器存储中供 $t(common:products.showdown) 使用。"
+    },
+    "showAllFormats": {
+      "label": "显示所有随机和自定义赛制",
+      "tooltip": "在当前世代可用的情况下，允许随机和自定义赛制在规则下拉列表中显示。"
+    },
+    "alwaysEditTypes": {
+      "label": "始终允许编辑属性",
+      "tooltip": "无论选择何种对战规则，都允许编辑宝可梦的属性。<br /><br />禁用此功能将恢复为已配置的<em>编辑宝可梦属性</em>设置。"
+    },
+    "alwaysEditMoves": {
+      "label": "始终允许编辑招式",
+      "tooltip": "无论选择何种对战规则，都允许访问招式编辑器。<br /><br />禁用此功能将恢复为已配置的<em>显示招式编辑器</em>设置。"
+    },
+    "alwaysShowGenetics": {
+      "label": "始终显示属性",
+      "tooltip": "始终在宝可梦属性表中显示 $t(pokedex:stats.base_other.0)、$t(pokedex:stats.ivs_other.1) 和 $t(pokedex:stats.evs_other.1)。在传统世代中，$t(pokedex:stats.evs_other.1) 可能仍会被隐藏，除非启用了 <em>$t(calcdex.showLegacyEvs.label)</em> $t(common:products.calcdex_one) 设置。<br /><br />禁用此功能将恢复为已配置的 <em>$t(calcdex.lockAuthGenetics.label)</em> 和 <em>$t(calcdex.lockPlayerGenetics.label)</em> $t(common:products.calcdex_one) 设置。"
+    },
+    "includeHazardsDamage": {
+      "label": "$t(calcdex.includeHazardsDamage.label)",
+      "tooltip": "$t(calcdex.includeHazardsDamage.tooltip)"
+    },
+    "includeEotDamage": {
+      "label": "$t(calcdex.includeEotDamage.label)",
+      "tooltip": "$t(calcdex.includeEotDamage.tooltip)"
+    }
+  },
+  "showdown": {
+    "autoAcceptSheets": {
+      "label": "自动接受公开队伍表",
+      "tooltip": "自动接受公开队伍表（OTS）请求，通常用于 VGC 规则。"
+    }
+  }
+}

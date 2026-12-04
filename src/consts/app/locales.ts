@@ -38,4 +38,17 @@ export const ShowdexLocaleBundles: ShowdexLocaleBundle[] = [
     updated: '2026-06-28T11:14:28.768Z',
     disabled: false,
   },
+  {
+    id: 'i18n.zh_cn',
+    ext: 'json',
+    ntt: 'locale',
+    name: '(i18n)',
+    label: '简体中文',
+    locale: 'zh_cn',
+    author: 'RadiantWF, ChatGPT & Google Translate',
+    desc: '(i18n)',
+    created: '2024-04-18T12:29:07.229+0800',
+    updated: '2026-12-05',
+    disabled: false,
+  },
 ];

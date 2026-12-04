@@ -1,0 +1,10 @@
+{
+  "scrollTop": "滚动到顶部",
+  "scrollBottom": "滚动到底部",
+  "scopeHint": "筛选来源…",
+  "textHint": "搜索日志…",
+  "flush": "导出日志",
+  "copy": "$t(common:labels.copy)",
+  "clear": "清空",
+  "close": "$t(common:labels.close)"
+}
